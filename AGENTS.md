@@ -1,5 +1,7 @@
 # Personal public website instructions
 
+**Agent work split:** Codex CLI and Antigravity do the building, split by task complexity; Claude plans and reviews; any subagent or session starts on Sonnet and moves to Opus only for a complex task.
+
 This is a public static portfolio and resume site. A push to `main` deploys it to GitHub Pages.
 
 - Treat every content change as public publication.
