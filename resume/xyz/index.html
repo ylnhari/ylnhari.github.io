@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hari YLN - AI/ML Engineer Resume</title>
+<style>
+@page {
+  size: A4;
+  margin: 12mm 13mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  color: #000;
+  background: #fff;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 13pt;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: #000;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  font: 10pt/1.3 Helvetica, Arial, sans-serif;
+}
+
+.toolbar button,
+.toolbar a {
+  display: inline-block;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #000;
+  border-radius: 0;
+  color: #000;
+  background: #fff;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sheet {
+  width: 210mm;
+  margin: 12pt auto 24pt;
+  padding: 12mm 13mm;
+  background: #fff;
+  box-shadow: 0 0 0 1px #bbb;
+}
+
+.sheet a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.compact-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.compact-header .name {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 14pt;
+  font-weight: 700;
+  line-height: 16pt;
+}
+
+.compact-header .contacts {
+  display: block;
+  flex: 0 1 auto;
+  text-align: right;
+  font-size: 8.8pt;
+  line-height: 11pt;
+  white-space: nowrap;
+}
+
+.headline {
+  margin: 2pt 0 5pt;
+  font-size: 10pt;
+  line-height: 13pt;
+}
+
+p.body {
+  margin: 0 0 4pt;
+  font-size: 10pt;
+  line-height: 13.5pt;
+}
+
+p.small {
+  margin: 0 0 2.5pt;
+  font-size: 9.8pt;
+  line-height: 12.5pt;
+}
+
+p.heading {
+  margin: 0 0 4pt;
+  font-size: 11.5pt;
+  font-weight: 700;
+  line-height: 14pt;
+  text-align: center;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+hr {
+  height: 0;
+  margin: 7pt 0 4pt;
+  border: 0;
+  border-top: 2pt solid #000;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.role-lead {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.employment-header {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  align-items: baseline;
+  gap: 0;
+  width: 100%;
+  margin: 7pt 0 2pt;
+  line-height: 12.5pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.employment-header > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.employment-header .title {
+  font-size: 10.5pt;
+  font-weight: 700;
+  text-align: left;
+}
+
+.employment-header .metadata {
+  font-size: 9.5pt;
+  font-weight: 400;
+  line-height: 12pt;
+  text-align: right;
+}
+
+p.subhead {
+  margin: 3pt 0 1.5pt;
+  font-size: 9.8pt;
+  font-weight: 700;
+  line-height: 12pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+p.bullet {
+  margin: 0 0 2.5pt;
+  padding-left: 10pt;
+  text-indent: -7pt;
+  font-size: 9.8pt;
+  line-height: 12.8pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@media screen and (max-width: 799px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .sheet {
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    box-shadow: none;
+  }
+
+  .compact-header {
+    align-items: flex-start;
+    flex-direction: column;
+    white-space: normal;
+  }
+
+  .compact-header .name {
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  .compact-header .contacts {
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .sheet p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+
+  .sheet p.heading {
+    font-size: 15px !important;
+  }
+
+  .employment-header {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .employment-header .title,
+  .employment-header .metadata {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    text-align: left;
+  }
+
+  .toolbar {
+    font-size: 14px;
+  }
+}
+
+@media print {
+  html,
+  body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .sheet {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+}
+</style>
+</head>
+<body>
+<nav class="toolbar" aria-label="Resume formats"><a href="/resume/">Resume hub</a><a href="/resume/full/">General styled two-page resume</a><a href="/resume/plain/">General plain two-page resume</a><a href="HariYLN-xyz.pdf" download data-resume-download="primary">Download PDF</a><button type="button" onclick="window.print()">Print</button></nav>
+<main class="sheet">
+  <header class="compact-header"><strong class="name">Laxmi Narasimha Hari Yelesetty</strong><span class="contacts"><a href="tel:+919916112881">+91 99161 12881</a> | <a href="mailto:ylnharimailme@gmail.com">ylnharimailme@gmail.com</a> | <a href="https://linkedin.com/in/ylnhari">LinkedIn</a> | <a href="https://github.com/ylnhari">GitHub</a> | <a href="https://ylnhari.github.io">Portfolio</a></span></header>
+  <p class="headline">AI/ML Engineer | Data Science &amp; Production ML | LLM Systems | GCP · Azure · GPU Computing</p>
+  <p class="body">AI/ML Engineer with 10+ years in software, data science and ML. Led a streaming fraud feature pipeline (up to 40,000 feature events/sec), GPU cybersecurity ML, LLM fine-tuning/serving and an internal-pilot RCA agent; lead the ML engineering team for a two-region sponsored-ads ML platform (nearly 3M requests/day).</p>
+
+  <hr>
+  <p class="heading">Skills</p>
+  <p class="small"><b>LLM Training &amp; Serving:</b> LLM Fine-tuning; LoRA / QLoRA; Unsloth; Hugging Face Transformers / PEFT; Accelerate; vLLM; OpenAI-Compatible Serving; LLM Evaluation; Google ADK; Gemini on Vertex AI; Vertex AI prefix caching</p>
+  <p class="small"><b>Modelling &amp; ML Methods:</b> Classical ML; Deep Learning; PyTorch; TensorFlow / Keras; ONNX Runtime; XGBoost; scikit-learn; Recommendations; Forecasting; Computer Vision; NLP; Feature Engineering; Autoencoders; Operations Research (OR-Tools)</p>
+  <p class="small"><b>GPU &amp; Distributed Computing:</b> Multi-GPU Training; CUDA; RAPIDS cuDF / CuPy; NVIDIA DGX (8×A100); Apache Beam / Dataflow; Pub/Sub; Dask</p>
+  <p class="small"><b>Cloud, Platform &amp; MLOps:</b> GCP (GKE, Vertex AI Pipelines / Feature Store / Vector Search, Cloud Run, Cloud Build, Artifact Registry); Microsoft Azure (Azure ML Pipelines / Registry, Function Apps, Logic Apps); Docker; Kubernetes; Helm; Istio; HPA Autoscaling; ArgoCD; Google KCC; GitOps; CI/CD; MLflow; OpenTelemetry; Prometheus / Grafana; Locust; pytest</p>
+  <p class="small"><b>Languages, Data &amp; Storage:</b> Python; SQL; BigQuery; MS SQL Server; Redis; GCS; Azure Blob; Pandas / NumPy; Git; Linux</p>
+
+  <hr>
+  <p class="heading">Experience</p>
+
+  <div class="role-lead">
+    <div class="employment-header"><span class="title">Lead Artificial Intelligence Engineer</span><span class="metadata"><b>Best Buy</b> | Jul 2025 – Present</span></div>
+    <p class="subhead">Engineering</p>
+    <p class="bullet">- Unlocked an estimated ~US$300K/year API-cost saving and kept inputs in-house, by replacing external LLM APIs with self-hosted open-source models served via Docker and vLLM on GKE behind OpenAI-compatible endpoints (HPA autoscaling, Istio routing, Prometheus/Grafana monitoring), reducing peak-demand exposure to external API availability.</p>
+  </div>
+  <p class="bullet">- Enabled zero-Python LLM task onboarding without separate per-model deployments, by building a config-driven LoRA/QLoRA framework (Unsloth, Hugging Face Transformers/PEFT, Accelerate) supporting single-GPU and distributed training, automated post-training evaluation, GCS artifact storage and hot-loadable adapters.</p>
+  <p class="bullet">- Delivered engineer-reviewed root-cause reports (~30 users, internal pilot, owner estimate), by solely building a read-only ADK/Gemini agent (30 tools across 16 GCP services and GitHub/git; runbooks covering 29 ML systems) on Cloud Run with OpenTelemetry tracing, Vertex AI prefix caching and an incident-replay evaluation harness.</p>
+  <p class="bullet">- Raised holiday fraud-score coverage ~20% and fed model input to fraud decisions that save US$1.5M/year, by building a streaming feature-generation pipeline (processing up to 40,000 feature events/sec) with Vertex AI Feature Store using Apache Beam (Python/Java SDKs), Dataflow and Pub/Sub, and deploying JWT-secured models on GKE with Vertex AI Pipelines retraining and Cloud Functions load testing.</p>
+  <p class="bullet">- Own ML architecture and engineering delivery, with hands-on contribution, for sponsored-product click and purchase prediction (nearly 3M requests/day, two GKE regions with health-checked DNS failover), taking data-science research into production through engagement feature pipelines, leakage-safe Vertex AI training gates, Vector Search retrieval, Redis caching and Cloud Build/ArgoCD GitOps.</p>
+  <p class="subhead">Reach and leadership</p>
+  <p class="bullet">- Lead the ML engineering team for the two-region sponsored-ads ML platform, setting protected dev-to-prod promotion, CI gates, separate code ownership and release standards followed by the team's ML engineers and applied scientists.</p>
+  <p class="bullet">- Streamlined data-science model handoff to production between applied scientists and ML engineers, by running Streamlit pre-production and shadow validation, mentoring engineers and introducing reusable AI-agent skills and repository conventions.</p>
+
+  <div class="role-lead">
+    <div class="employment-header"><span class="title">Lead ML Engineer</span><span class="metadata"><b>Wipro (Client: Best Buy)</b> | Aug 2023 – Jul 2025</span></div>
+    <p class="subhead">Engineering</p>
+    <p class="bullet">- Surfaced findings during red-team hunting with anomaly detection on billion-row AWS CloudTrail logs, by building per-entity unsupervised PyTorch autoencoders on NVIDIA DGX (8×A100, 1TB RAM) with RAPIDS cuDF/CuPy, continuous retraining, MLflow model management and Grafana alerting.</p>
+  </div>
+  <p class="bullet">- Doubled phishing throughput to 2,400 emails/sec and caught campaigns that bypassed Proofpoint's initial filters, by replacing a legacy classifier with GPU-accelerated XGBoost pipelines (RAPIDS cuDF/CuPy), migrating ingestion from Elasticsearch to Microsoft Sentinel and integrating analyst feedback for quarantine.</p>
+  <p class="bullet">- Doubled abuse-inbox triage volume and cut manual review, by enhancing an inherited workflow with GenAI-assisted triage, ML classification, OCR (pytesseract) and GPU data processing (cuDF) to extract obfuscated scammer identifiers from emails and attachments for security-team takedowns.</p>
+  <p class="subhead">Reach and leadership</p>
+  <p class="bullet">- Helped scale the client AI team from 2 to 24 members, by screening 300+ resumes, conducting 50+ technical interviews, mentoring ML/MLOps engineers and supplying team performance feedback.</p>
+  <p class="bullet">- Earned Best Buy's AML Hall of Fame recognition (2024), by implementing and expanding the cyber DGX framework and helping guide other offshore team members.</p>
+
+  <div class="role-lead">
+    <div class="employment-header"><span class="title">Lead Data Scientist</span><span class="metadata"><b>Accenture</b> | May 2021 – Sep 2023</span></div>
+    <p class="subhead">Engineering</p>
+    <p class="bullet">- Led BamaGruppen product-quality prediction delivery, driving US$2.5M/year savings (truck inspections 130 to 160/day, low-quality detection +17%, customer approval +20%), by building automated Azure ML training/serving pipelines, model registry, container deployments and Logic Apps.</p>
+  </div>
+  <p class="bullet">- Automated manual transport planning—saving many planning hours with better truck plans, fewer trucks and better delivery time—by building an OR-Tools mixed-integer API on Azure Functions with Logic Apps routing, scheduled RPA retrieval and GitHub/Azure DevOps CI/CD.</p>
+  <p class="subhead">Reach and leadership</p>
+  <p class="bullet">- Mentored 2 data scientists, by guiding them through real ML and data-analysis project tasks.</p>
+
+  <div class="role-lead">
+    <div class="employment-header"><span class="title">Data Scientist</span><span class="metadata"><b>GD Research Center</b> | May 2020 – May 2021</span></div>
+    <p class="bullet">- Informed global client intelligence reports across 15+ industry verticals (12–36 month horizons), by building domain-aware time-series forecasting and feature-engineering pipelines in Python.</p>
+  </div>
+
+  <div class="role-lead">
+    <div class="employment-header"><span class="title">Deep Learning Engineer</span><span class="metadata"><b>Tata Consultancy Services</b> | Jul 2019 – Mar 2020</span></div>
+    <p class="bullet">- Achieved 90% wafer defect accuracy, training on ~1M images in ~3 hours, by building concurrent TFRecord ingestion and multi-GPU DenseNet training on GCP; deployed with Docker/TF Serving at Amkor, South Korea and trained the client team.</p>
+  </div>
+
+  <div class="role-lead">
+    <div class="employment-header"><span class="title">Senior Software Engineer - Machine Learning</span><span class="metadata"><b>Infosys</b> | May 2016 – Jul 2019</span></div>
+    <p class="bullet">- Shifted sales prioritization from intuition-based to data-driven, by building a logistic-regression win/loss model, SSIS/SQL Server load, SSAS cube and Power BI dashboard.</p>
+  </div>
+  <p class="bullet">- Reduced defect-investigation time across sprints (earning an Infosys Insta Award), by building an automated impact-analysis tool.</p>
+
+  <hr>
+  <p class="heading">Certifications</p>
+  <p class="small">Google Cloud Certified: Generative AI Leader · Oracle Cloud Infrastructure 2024 Generative AI Certified Professional</p>
+  <p class="small">Microsoft Certified: Azure AI Engineer Associate · Azure Data Scientist Associate</p>
+
+  <hr>
+  <p class="heading">Education</p>
+  <div class="employment-header" style="margin-top:4pt"><span class="title">B.E., Electrical and Electronics Engineering</span><span class="metadata"><b>Andhra University</b> | 2012 – 2016</span></div>
+
+  <hr>
+  <p class="heading">Selected Awards</p>
+  <p class="small">Best Buy Talent Quotient (2026) — holiday fraud-score coverage ~20% &amp; ~$300K estimated annual LLM API-cost savings</p>
+  <p class="small">Best Buy client AML Hall of Fame (2024, Wipro engagement) · Wipro: 6 recognition awards, including Above &amp; Beyond and Pinnacle</p>
+  <p class="small">Accenture: Delivery Excellence · Kudos ×2 · Infosys: Insta Award ×2</p>
+</main>
+</body>
+</html>
