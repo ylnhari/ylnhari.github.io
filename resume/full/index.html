@@ -143,12 +143,13 @@ body{font-family:'Inter',-apple-system,sans-serif;background:#dde3ee;color:var(-
 }
 
 /* Compact styled sidebar; ATS skill taxonomy is maintained separately. */
-.left-col .tag{font-size:7pt;line-height:1.3}.left-col .l-heading{font-size:7pt}.left-col .cert,.left-col .cert-org,.left-col .cert-name,.left-col .edu-detail{font-size:7.5pt;line-height:1.45}
+.left-col .tag{font-size:7pt;line-height:1.3}.left-col .l-heading{font-size:7pt}.left-col .cert,.left-col .cert-org,.left-col .cert-name,.left-col .edu-detail{font-size:8pt;line-height:1.5}.left-col .edu-degree{font-size:8.5pt;margin-bottom:3px}
 
 .bullets li{font-size:9.5pt;line-height:1.6}.timeline>.exp-item:nth-child(3) .bullets li{font-size:10.4pt;line-height:1.65}.earlier-grid .bullets li{font-size:10.2pt;line-height:1.6}
-@media print{.left-col .l-section[data-sidebar-page="2"]{break-before:page;page-break-before:always}}
+@media print{.left-col .l-section[data-sidebar-page="2"]{break-before:page;page-break-before:always;padding-top:20px}}
 /* Match ATS skills without reducing the approved font sizes. */
-.left-col .ats-skills{margin-bottom:4px}.left-col .ats-skills .tags{gap:1.5px}.left-col .ats-skills .tag{padding:.5px 2px}.left-col .ats-skills .l-heading{letter-spacing:.02em;padding-bottom:2px;margin-bottom:3px}
+.left-col .ats-skills{margin-bottom:11px}.left-col .ats-skills .tags{gap:2.5px}.left-col .ats-skills .tag{padding:1.5px 3.5px}.left-col .ats-skills .l-heading{letter-spacing:.04em;padding-bottom:3px;margin-bottom:5px}
+.left-col .l-section:not(.ats-skills){margin-bottom:22px}.left-col .l-section:not(.ats-skills) .l-heading{font-size:7.5pt;padding-bottom:5px;margin-bottom:10px}.left-col .cert{margin-bottom:11px}
 </style>
 <style id="resume-mobile">
 @media screen and (max-width:850px){
@@ -203,7 +204,7 @@ html,body{max-width:100%;overflow-wrap:anywhere}
 <div class="body">
 <div class="left-col">
 <div class="l-section ats-skills"><div class="l-heading">LLM Training &amp; Serving</div><div class="tags"><span class="tag t-light">LLM Fine-tuning</span><span class="tag t-light">LoRA / QLoRA</span><span class="tag t-light">Evaluation</span><span class="tag t-light">OpenAI-Compatible Serving</span></div></div><div class="l-section ats-skills"><div class="l-heading">Modelling &amp; Analytical Methods</div><div class="tags"><span class="tag t-light">Classical ML</span><span class="tag t-light">Deep Learning</span><span class="tag t-light">Computer Vision</span><span class="tag t-light">NLP</span><span class="tag t-light">Forecasting</span><span class="tag t-light">Feature Engineering</span><span class="tag t-light">Operations Research</span><span class="tag t-light">Autoencoders</span></div></div><div class="l-section ats-skills"><div class="l-heading">Frameworks &amp; APIs</div><div class="tags"><span class="tag t-light">scikit-learn</span><span class="tag t-light">XGBoost</span><span class="tag t-light">PyTorch</span><span class="tag t-light">TensorFlow</span><span class="tag t-light">Hugging Face / PEFT</span><span class="tag t-light">Unsloth</span><span class="tag t-light">vLLM</span><span class="tag t-light">OR-Tools</span></div></div><div class="l-section ats-skills"><div class="l-heading">GPU &amp; Distributed Computing</div><div class="tags"><span class="tag t-light">Multi-GPU Training</span><span class="tag t-light">RAPIDS cuDF / CuPy</span></div></div><div class="l-section ats-skills"><div class="l-heading">Model Lifecycle</div><div class="tags"><span class="tag t-light">MLflow</span><span class="tag t-light">Evaluation / Registry</span><span class="tag t-light">Retraining</span><span class="tag t-light">Vertex AI / Azure ML Pipelines</span><span class="tag t-light">Feature Store</span></div></div><div class="l-section ats-skills"><div class="l-heading">Cloud &amp; Deployment</div><div class="tags"><span class="tag t-light">GCP / Azure</span><span class="tag t-light">GKE / Kubernetes</span><span class="tag t-light">Docker</span><span class="tag t-light">Cloud Run / Functions</span><span class="tag t-light">Azure Functions / Logic Apps</span><span class="tag t-light">Helm / Istio</span></div></div><div class="l-section ats-skills"><div class="l-heading">Reliability &amp; Reporting</div><div class="tags"><span class="tag t-light">CI/CD</span><span class="tag t-light">Cloud Build</span><span class="tag t-light">ArgoCD / GitOps</span><span class="tag t-light">Prometheus / Grafana</span><span class="tag t-light">Monitoring / Load Testing</span><span class="tag t-light">Streamlit / Power BI</span></div></div><div class="l-section ats-skills"><div class="l-heading">Languages, Data &amp; Storage</div><div class="tags"><span class="tag t-light">Python</span><span class="tag t-light">SQL</span><span class="tag t-light">Beam / Dataflow</span><span class="tag t-light">Pub/Sub</span><span class="tag t-light">BigQuery</span><span class="tag t-light">Redis</span><span class="tag t-light">GCS / Azure Blob</span><span class="tag t-light">Pandas / NumPy</span><span class="tag t-light">Dask</span><span class="tag t-light">Git / Linux</span></div></div>
-<div class="l-section">
+<div class="l-section" data-sidebar-page="2">
 <div class="l-heading">Certifications</div>
 <div class="cert"><span class="cert-org">Google Cloud Certified</span><span class="cert-name">Generative AI Leader</span></div>
 <div class="cert"><span class="cert-org">Oracle Cloud Infrastructure 2024</span><span class="cert-name">Generative AI Certified Professional</span></div>
@@ -216,14 +217,6 @@ html,body{max-width:100%;overflow-wrap:anywhere}
 <span class="edu-degree">B.E. Electrical &amp; Electronics</span>
 <span class="edu-detail">Andhra University, Visakhapatnam</span>
 <span class="edu-detail">2012 – 2016  ·  80%</span>
-</div>
-<div class="l-section" data-sidebar-page="2">
-<div class="l-heading">Honors &amp; Awards</div>
-<div class="cert"><span class="cert-org">Best Buy — Talent Quotient 2026</span><span class="cert-name">Fraud-score coverage +20% · ~$300K estimated annual API-cost savings</span></div>
-<div class="cert"><span class="cert-org">Best Buy client - AML Hall of Fame 2024 (Wipro engagement)</span><span class="cert-name">Above &amp; Beyond recognition</span></div>
-<div class="cert"><span class="cert-org">Wipro — 6 further awards</span><span class="cert-name">Above &amp; Beyond · Pinnacle · Being Responsive ×3 (2024–25)</span></div>
-<div class="cert"><span class="cert-org">Accenture</span><span class="cert-name">Delivery Excellence · Kudos ×2</span></div>
-<div class="cert"><span class="cert-org">Infosys</span><span class="cert-name">Insta Award ×2</span></div>
 </div>
 <div class="l-section">
 <div class="l-heading">Domain &amp; Client Breadth</div>
