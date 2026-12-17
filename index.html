@@ -262,7 +262,7 @@ footer .brand{font-size:15px;color:var(--muted)}
       <div class="about-card reveal">
         <p>I'm an <b>AI/ML engineering leader</b>. My focus is the unglamorous, decisive part: taking a model from <i>"works in a notebook"</i> to <i>"serves real traffic"</i> — reliably, observably, and at scale.</p>
         <p>I started on <b>enterprise mainframes</b> — COBOL, JCL, Db2 — where reliability isn't optional. That foundation became my edge: I moved through <b>data science</b>, <b>GPU-accelerated ML</b> (8×A100 DGX), and into <b>LLM engineering</b>.</p>
-        <p>Today I <b>lead AI engineering at Best Buy India</b> across six systems: our <b>Sponsored Product Ads ML Platform</b> (nearly 3M requests/day across two GKE regions with hybrid semantic retrieval, Vertex AI Vector Search, and low-latency ONNX ranking); an <b>LLM Fine-Tuning &amp; Serving Platform</b> (config-driven LoRA/QLoRA fine-tuning and GKE vLLM serving powering enterprise support and shopping-assistant workloads, ~US$300K/year estimated API-cost savings); <b>Retail Fraud Streaming &amp; Scoring</b> (real-time Apache Beam / Dataflow pipelines peaking at 200,000+ generated feature events/sec during holiday traffic with Vertex AI Feature Store and GKE XGBoost scoring, contributing to <b>US$1.5M/year in fraud-prevention savings</b>); an active <b>Agentic Auto-Research Framework</b> and shared knowledge catalog enabling reproducible, long-horizon autonomous ML experiments with isolated evaluation and holdout governance; an <b>Autonomous Incident RCA Agent</b> (Google ADK and Gemini on Vertex AI, piloted on Cloud Run with enforced cost/safety guardrails and blind replay evaluation); and a staging-validated <b>In-House Open-Source Embedding Platform</b> on GKE replacing paid external embedding APIs for search and batch catalog indexing. My MLOps work spans <b>GCP and Azure</b>.</p>
+        <p>Today I <b>lead AI engineering at Best Buy India</b> across six systems: our <b>Sponsored Product Ads ML Platform</b> (nearly 3M requests/day across two GKE regions with hybrid semantic retrieval, Vertex AI Vector Search, and low-latency ONNX ranking); an <b>LLM Fine-Tuning &amp; Serving Platform</b> (config-driven LoRA/QLoRA fine-tuning and GKE vLLM serving powering enterprise support and shopping-assistant workloads, ~US$300K/year estimated API-cost savings); <b>Retail Fraud Streaming &amp; Scoring</b> (real-time Apache Beam / Dataflow pipelines peaking at 200,000+ generated feature events/sec during holiday traffic with Vertex AI Feature Store and GKE XGBoost scoring, contributing to <b>US$1.5M/year in fraud-prevention savings</b>); an active <b>Agentic ML Research &amp; Evaluation Framework</b> where engineers supply a hypothesis and evaluation criteria and autonomous agents run bounded, long-horizon experiment loops while capturing reusable team knowledge; an <b>Autonomous Incident RCA Agent</b>, a general-purpose cloud production incident-investigation agent (Google ADK and Gemini on Vertex AI, piloted on Cloud Run) spanning APIs, Kubernetes, networking, brokers, databases, data pipelines and GitOps; and a staging-validated <b>Self-Hosted Embedding Platform (Open-Source Models)</b> on GKE targeting ~30 ms online latency against ~70–100 ms from external managed embedding APIs. My MLOps work spans <b>GCP and Azure</b>.</p>
         <p>Today I work deep inside <b>production AI systems and GPU inference internals</b> — from CUDA Graphs, selective FP16 precision debugging, and kernel/attention fusion to autonomous agentic systems for incident investigation and long-horizon ML research. I build in public, write what I learn, and chase the hard problems.</p>
       </div>
       <div class="timeline reveal">
@@ -273,9 +273,9 @@ footer .brand{font-size:15px;color:var(--muted)}
             <li><b>Sponsored Product Ads ML Platform:</b> Sponsored-product recommendations serving nearly 3M requests/day across two GKE regions — engagement feature pipelines, governed Vertex AI training, hybrid semantic retrieval (Vertex AI Vector Search), low-latency ONNX ranking, and regional Redis caching</li>
             <li><b>LLM Fine-Tuning &amp; Serving Platform:</b> Config-driven LoRA/QLoRA fine-tuning (Unsloth/PEFT) and GKE vLLM serving enabling zero-Python task onboarding for enterprise support and shopping-assistant workloads (~US$300K/year estimated API-cost savings)</li>
             <li><b>Retail Fraud Streaming &amp; Scoring:</b> Real-time fraud feature pipelines (peaking at 200,000+ generated feature events/sec during holiday traffic on Apache Beam / Dataflow with Vertex AI Feature Store) and GKE XGBoost scoring contributing to US$1.5M/year in fraud-prevention savings</li>
-            <li><b>Autonomous Incident RCA Agent:</b> Read-only incident-investigation agent (Google ADK, Gemini on Vertex AI, Cloud Run) piloted by ~30 engineers with reviewed institutional memory, enforced cost/safety guardrails, and blind replay evaluation — cutting investigation time from hours to minutes</li>
-            <li><b>Agentic Auto-Research Framework:</b> Active agentic ML research framework and shared knowledge catalog enabling applied scientists and engineers to run reproducible, long-horizon autonomous experiments with isolated evaluation and holdout governance</li>
-            <li><b>In-House Open-Source Embedding Platform (Staging-Validated):</b> GKE GPU embedding serving replacing paid external managed embedding APIs for real-time search and batch catalog indexing, with numerical validation, request-rate and GPU-utilization autoscaling, and automated pre-release certification</li>
+            <li><b>Autonomous Incident RCA Agent:</b> General-purpose cloud production incident-investigation agent (Google ADK, Gemini on Vertex AI, Cloud Run) spanning APIs, Kubernetes, load balancers and networking, message brokers, caches, databases, data pipelines and GitOps, tailored to team runbooks; heavy pilot use on ML serving APIs and data pipelines by ~30 engineers, cutting investigation time from hours to minutes</li>
+            <li><b>Agentic ML Research &amp; Evaluation Framework:</b> General-purpose agentic ML experimentation framework: engineers supply a hypothesis and evaluation criteria, and autonomous coding and research agents run bounded, long-horizon experiment loops that check prior findings and capture reusable institutional knowledge (active internal use)</li>
+            <li><b>Self-Hosted Embedding Platform, Open-Source Models (Staging-Validated):</b> GKE GPU embedding serving targeting ~30 ms online latency versus ~70–100 ms from external managed embedding APIs, with full control of retrieval quality, model flexibility and data governance; GPU-utilization autoscaling and automated pre-release certification, production rollout planned</li>
           </ul>
         </div>
         <div class="tl-item">
@@ -345,26 +345,26 @@ footer .brand{font-size:15px;color:var(--muted)}
           </text>
 
           <!-- 1. Agentic Systems -->
-          <a class="sys-node" href="/resume/profile/#projects" target="_blank" rel="noopener" aria-label="Agentic Systems: Incident RCA Agent and Agentic Auto-Research">
+          <a class="sys-node" href="/resume/profile/#projects" target="_blank" rel="noopener" aria-label="Agentic Systems: Incident RCA Agent and Agentic ML Research Framework">
             <rect class="sys-box" x="12" y="14" width="296" height="142" rx="14" fill="url(#sysCardFill)" stroke="rgba(110,168,255,0.35)" stroke-width="1.25" />
             <circle cx="28" cy="34" r="4" fill="#6ea8ff" />
             <text x="39" y="38" fill="#6ea8ff" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="600" letter-spacing="1">01 // AGENTIC SYSTEMS</text>
             <text x="28" y="63" fill="#e9ecf5" font-family="'Sora',sans-serif" font-size="15.5" font-weight="700">Agentic Systems</text>
             <text x="28" y="87" fill="#9aa3bf" font-family="'Inter',sans-serif" font-size="12">• Incident RCA Agent</text>
-            <text x="28" y="107" fill="#9aa3bf" font-family="'Inter',sans-serif" font-size="12">• Agentic Auto-Research</text>
+            <text x="28" y="107" fill="#9aa3bf" font-family="'Inter',sans-serif" font-size="12">• Agentic ML Research Framework</text>
             <line x1="28" y1="122" x2="292" y2="122" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
             <text x="28" y="141" fill="#646c89" font-family="'JetBrains Mono',monospace" font-size="10.5">Google ADK · Vertex AI</text>
             <text class="sys-link" x="292" y="141" text-anchor="end" fill="#6ea8ff" font-family="'Inter',sans-serif" font-size="11.5" font-weight="600">Profile ↗</text>
           </a>
 
           <!-- 2. GPU Inference & LLMs -->
-          <a class="sys-node" href="/resume/profile/#projects" target="_blank" rel="noopener" aria-label="GPU Inference and LLMs: LLM Fine-Tuning and vLLM Serving, and In-House Embedding Platform">
+          <a class="sys-node" href="/resume/profile/#projects" target="_blank" rel="noopener" aria-label="GPU Inference and LLMs: LLM Fine-Tuning and vLLM Serving, and Self-Hosted Embedding Platform">
             <rect class="sys-box" x="332" y="14" width="296" height="142" rx="14" fill="url(#sysCardFill)" stroke="rgba(34,211,238,0.35)" stroke-width="1.25" />
             <circle cx="348" cy="34" r="4" fill="#22d3ee" />
             <text x="359" y="38" fill="#22d3ee" font-family="'JetBrains Mono',monospace" font-size="10.5" font-weight="600" letter-spacing="1">02 // GPU INFERENCE &amp; LLMS</text>
             <text x="348" y="63" fill="#e9ecf5" font-family="'Sora',sans-serif" font-size="15.5" font-weight="700">GPU Inference &amp; LLMs</text>
             <text x="348" y="87" fill="#9aa3bf" font-family="'Inter',sans-serif" font-size="12">• vLLM Multi-Adapter GKE</text>
-            <text x="348" y="107" fill="#9aa3bf" font-family="'Inter',sans-serif" font-size="12">• In-House Embedding Platform (Staging)</text>
+            <text x="348" y="107" fill="#9aa3bf" font-family="'Inter',sans-serif" font-size="12">• Self-Hosted Embedding (Staging)</text>
             <line x1="348" y1="122" x2="612" y2="122" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
             <text x="348" y="141" fill="#646c89" font-family="'JetBrains Mono',monospace" font-size="10.5">CUDA · MPS · SGLang</text>
             <text class="sys-link" x="612" y="141" text-anchor="end" fill="#22d3ee" font-family="'Inter',sans-serif" font-size="11.5" font-weight="600">Profile ↗</text>
