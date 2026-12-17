@@ -419,7 +419,7 @@ footer a{color:var(--indigo);text-decoration:none}
           <li><strong>LLM Fine-Tuning &amp; Serving Platform (Production):</strong> Spearheaded a config-driven LoRA/QLoRA fine-tuning framework (Unsloth + Hugging Face PEFT dual-backend, config-driven YAML task onboarding, multi-task single-adapter training) and deployed <strong>vLLM OpenAI-compatible serving on GKE</strong> with HPA autoscaling, Istio routing, hot-swap adapters, GCS model store, Artifact Registry versioning, Cloud Build CI, and Prometheus/Grafana observability — backing <strong>~$300K/year in estimated API-cost savings</strong> and stronger data governance.</li>
           <li><strong>Retail Fraud Detection &amp; Prevention Ecosystem (Production):</strong> Led design and implementation of a streaming feature-generation pipeline using Apache Beam and GCP Dataflow, processing <strong>200,000+ generated feature events/sec at holiday peak</strong> into Pub/Sub and Vertex AI Feature Store, paired with a FastAPI/XGBoost scoring endpoint on Kubernetes; contributes to <strong>US$1.5 million/year</strong> in fraud-prevention savings.</li>
           <li><strong>Autonomous Incident Root-Cause Analysis Agent (Internal Pilot):</strong> Architected and implemented a general-purpose cloud production incident-investigation agent (Google ADK + Gemini on Vertex AI) spanning APIs, Kubernetes, load balancers and networking, message brokers, caches, databases, data pipelines, and GitOps/code — customized to our team's patterns and runbooks, with heavy internal pilot usage on ML serving APIs and data pipelines — piloted locally by ~30 engineers (cloud job validated), featuring <strong>human-reviewed knowledge promotion for cross-incident memory, parallel tool execution, enforced per-run dollar cost caps, programmatic HTML chart reports, and Slack/interactive assistant skills</strong>.</li>
-          <li><strong>Agentic ML Research &amp; Evaluation Framework (Active Internal Use):</strong> Architected and rolled out a general-purpose agentic ML experimentation framework and typed Git-native knowledge catalog actively used by applied scientists and ML engineers: given a hypothesis/goal and evaluation criteria, autonomous coding/research agents run bounded, long-horizon experimentation loops automating iterative ML engineering work, check prior findings first, enforce single-shot holdout gates, and capture reusable institutional knowledge via draft-PR catalog promotion.</li>
+          <li><strong>Auto-Research — Agentic ML Experimentation Framework (Active Internal Use):</strong> Architected and rolled out a general-purpose agentic ML experimentation framework and typed Git-native knowledge catalog actively used by applied scientists and ML engineers: given a hypothesis/goal and evaluation criteria, autonomous coding/research agents run bounded, long-horizon experimentation loops automating iterative ML engineering work, check prior findings first, enforce single-shot holdout gates, and capture reusable institutional knowledge via draft-PR catalog promotion.</li>
           <li><strong>Self-Hosted Embedding Platform (Open-Source Models — Staging Validated):</strong> Engineered a weight-free, single-image GPU/CPU embedding serving platform on GKE using open-source models to reduce online embedding latency from ~70–100 ms (external managed APIs) toward a ~30 ms target while giving full control over retrieval quality, model flexibility, and data governance — featuring CUDA Graphs, NVIDIA MPS, selective FP16/FP32-safe precision, pre-built startup compile caching, and Kubernetes autoscaling driven by live request rate and GPU utilization (validated in staging; production rollout planned).</li>
           <li>Championed <strong>GitOps</strong> — Git workflows for CI, Cloud Build for CD, Google KCC for infrastructure automation, and ArgoCD for scalable Kubernetes deployments; defined AI engineering standards across the org.</li>
         </ul>
@@ -1288,7 +1288,7 @@ Shared representation / layers
     </div>
 
     <div class="proj-card" data-canonical-project="18">
-      <div class="proj-head"><div class="proj-name">Agentic ML Research &amp; Evaluation Framework</div><div class="proj-badges"><span class="proj-maturity active">Active Internal Use</span><span class="proj-emp">Best Buy</span></div></div>
+      <div class="proj-head"><div class="proj-name">Auto-Research — Agentic ML Experimentation Framework</div><div class="proj-badges"><span class="proj-maturity active">Active Internal Use</span><span class="proj-emp">Best Buy</span></div></div>
       <div class="proj-period">Nov 2026 – Present</div>
       <div class="proj-summary">
         <p><strong>Business Problem &amp; Purpose:</strong> Ad-hoc ML experimentation in notebooks or unconstrained AI coding agents frequently suffers from silent evaluator drift, repeated holdout overfitting, numerical or correctness regressions missed by small smoke checks, non-reproducible environments, and tribal amnesia where teams repeat dead ends because prior findings are unsearchable.</p>
@@ -1298,7 +1298,7 @@ Shared representation / layers
       <div class="proj-impact"><span class="lbl">Status</span><strong>Active Internal Use</strong> as a general-purpose agentic ML experimentation framework by applied scientists &amp; ML engineers for reproducible long-horizon experimentation and institutional knowledge sharing · Early worked-example studies documented inside collapsible details.</div>
       <div class="proj-stack"><span class="proj-tag">Agentic AI</span><span class="proj-tag">Long-Horizon Research</span><span class="proj-tag">Playbook / Skills</span><span class="proj-tag">YAML Ontology</span><span class="proj-tag">Bounded Eval Loops</span><span class="proj-tag">Holdout Governance</span><span class="proj-tag">Institutional Memory</span><span class="proj-tag">GitOps Catalog</span><span class="proj-tag">Python</span><span class="proj-tag">pytest</span></div>
       <details class="proj-full" data-canonical-project="18">
-        <summary aria-label="Toggle full details for Agentic ML Research &amp; Evaluation Framework"><span class="proj-full-show">Show full technical details</span><span class="proj-full-hide">Hide full technical details</span></summary>
+        <summary aria-label="Toggle full details for Auto-Research — Agentic ML Experimentation Framework"><span class="proj-full-show">Show full technical details</span><span class="proj-full-hide">Hide full technical details</span></summary>
         <div class="proj-full-body">
           <h4>Engineering Ownership</h4>
           <p>Creator, architect, and sole developer of the skill playbook, typed research ontology, shared knowledge catalog, CLI query/validation scripts, offline CI suite, and initial worked-example studies (Python 3.12 with zero external runtime dependencies; offline pytest suite plus Ruff lint/format, docstring, secret-scan, link, and catalog-integrity gates in GitHub Actions).</p>
@@ -1353,7 +1353,7 @@ Shared representation / layers
           <p>Explicitly separates cooperative agent-level guardrails (approval boundaries, read-only planning, advisory cost/time limits) from hard host/cloud enforcement (least-privilege short-lived IAM, container/network isolation, provider billing caps). Zero credentials or private raw data enter the shared catalog or HTML reports.</p>
 
 <div class="arch-diagram-wrap" style="overflow-x:auto;margin:1.25rem 0;border:1px solid rgba(128,128,128,0.25);border-radius:12px;padding:12px;background:#0f172a;">
-<svg viewBox="0 0 980 410" width="100%" style="min-width:760px;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;" role="img" aria-label="Agentic ML Research &amp; Evaluation Framework Workflow and Knowledge Catalog Architecture">
+<svg viewBox="0 0 980 410" width="100%" style="min-width:760px;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;" role="img" aria-label="Auto-Research — Agentic ML Experimentation Framework Workflow and Knowledge Catalog Architecture">
   <defs>
     <marker id="arr-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
@@ -1366,7 +1366,7 @@ Shared representation / layers
     </marker>
   </defs>
   <rect width="980" height="410" rx="10" fill="#0f172a"/>
-  <text x="24" y="32" fill="#f8fafc" font-size="15" font-weight="700">Agentic ML Research &amp; Evaluation Framework — Bounded Autonomous ML Experimentation</text>
+  <text x="24" y="32" fill="#f8fafc" font-size="15" font-weight="700">Auto-Research — Bounded Autonomous ML Experimentation</text>
   <text x="24" y="50" fill="#94a3b8" font-size="11.5">General-purpose experimentation playbook for coding-agent harnesses (Copilot / Claude Code / Codex / Gemini CLI) · Active Internal Use</text>
 
   <!-- Step 1 -->
