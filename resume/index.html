@@ -125,6 +125,35 @@ main{max-width:900px;margin:0 auto;padding:36px 24px 60px}
 /* FOOTER */
 footer{text-align:center;padding:24px;font-size:12px;color:var(--sl400)}
 footer a{color:var(--indigo);text-decoration:none}
+
+/* Screen-only responsive enhancements */
+@media screen and (max-width:640px){
+  .resume-card[href="/resume/profile/"]{flex-direction:column!important}
+  .resume-card[href="/resume/profile/"] .card-preview{width:100%!important;min-height:90px!important}
+  .archive-table-scroll{display:block;width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--sl200);border-radius:10px;background:white}
+  .archive-table{min-width:640px;border:0;border-radius:0;overflow:visible}
+  .archive-table th,.archive-table td{padding:10px 12px;white-space:nowrap}
+  .archive-table td:nth-child(4){white-space:normal;min-width:180px}
+  .dl-btn{white-space:nowrap}
+}
+@media screen and (min-width:900px){
+  #targeted-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (min-width:1000px){
+  nav{padding-inline:max(24px,calc((100% - min(90vw,1700px)) / 2 + 24px))}
+  .hero{padding-inline:24px}
+  .hero-inner,main{max-width:clamp(900px,90vw,1700px)}
+  .hero-sub{max-width:85ch}
+  main>.section-head:first-child+.cards-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .resume-card[href="/resume/profile/"] .card-desc{max-width:86ch}
+}
+@media screen and (min-width:1200px){
+  #targeted-cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .archive-grid,#targeted-extra{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+}
+@media screen and (min-width:1440px){
+  .archive-grid,#targeted-extra{grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+}
 </style>
 </head>
 <body>

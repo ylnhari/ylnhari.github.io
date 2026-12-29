@@ -259,6 +259,88 @@ footer a{color:var(--indigo);text-decoration:none}
   .card{padding:20px 16px}
   .proj-grid{grid-template-columns:1fr}
 }
+
+/* Screen-only wide-viewport layout */
+@media screen{
+  main>.card{scroll-margin-top:76px}
+  .profile-toc{display:none}
+}
+@media screen and (min-width:1100px){
+  nav{padding-inline:max(24px,calc((100% - min(92vw,1700px)) / 2 + 24px))}
+  .hero{padding-inline:24px}
+  .hero-inner{max-width:min(92vw,1700px);display:grid;grid-template-columns:minmax(0,1.35fr) auto;column-gap:40px;align-items:end}
+  .hero-tag,.hero-name,.hero-fullname,.hero-headline,.hero-contact{grid-column:1}
+  .hero-tag{justify-self:start}
+  .hero-headline{max-width:78ch}
+  .hero-contact{margin-bottom:0}
+  .hero-actions{grid-column:2;grid-row:2 / span 4;align-self:center;justify-content:flex-end;margin-bottom:0}
+  main{max-width:min(92vw,1700px)}
+  .skill-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
+  .skill-tag{max-width:100%;overflow-wrap:break-word}
+  .impact-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .proj-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .proj-card:has(.proj-full[open]){grid-column:1 / -1}
+  .proj-card:has(.proj-full[open]) .proj-full-body p,
+  .proj-card:has(.proj-full[open]) .proj-full-body li{max-width:90ch}
+}
+@media screen and (min-width:1180px){
+  .profile-shell{max-width:min(92vw,1700px);margin:0 auto;padding:28px 24px 80px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}
+  .profile-shell>main{max-width:none;margin:0;padding:0;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+  .profile-shell>main>.card{margin-bottom:0;grid-column:1 / -1}
+  .profile-shell>main>.card.collapsed[data-section="open-source-personal-projects"],
+  .profile-shell>main>.card.collapsed[data-section="licenses-certifications"],
+  .profile-shell>main>.card.collapsed[data-section="honors-awards"],
+  .profile-shell>main>.card.collapsed[data-section="recommendations"],
+  .profile-shell>main>.card.collapsed[data-section="writing-community"],
+  .profile-shell>main>.card.collapsed[data-section="courses-training"],
+  .profile-shell>main>.card.collapsed[data-section="languages"]{grid-column:auto}
+  .profile-toc{display:block;position:sticky;top:76px;background:white;border:1px solid var(--sl200);border-radius:12px;padding:12px 10px;max-height:calc(100vh - 96px);overflow-y:auto}
+  .profile-toc-list{display:flex;flex-direction:column;gap:2px}
+  .profile-toc-link{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:7px;font-size:12.5px;font-weight:500;color:var(--sl600);text-decoration:none;line-height:1.35;transition:background .15s,color .15s}
+  .profile-toc-link::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--sl300);flex-shrink:0;transition:background .15s}
+  .profile-toc-link.is-open::before{background:var(--indigo-l)}
+  .profile-toc-link:hover{background:var(--sl50);color:var(--sl800)}
+  .profile-toc-link.is-active{background:var(--in50);color:var(--in800);font-weight:600}
+  .profile-toc-link.is-active::before{background:var(--indigo)}
+  .profile-toc-link:focus-visible{outline:2px solid var(--indigo);outline-offset:1px}
+  .exp-item{grid-template-columns:16px minmax(0,1fr)}
+  .exp-content{min-width:0}
+  .exp-ul li{max-width:88ch}
+  .about-text p{max-width:86ch}
+  .edu-row,.edu-row>div:nth-child(2),.cert-item,.cert-item>div{min-width:0}
+  .link-row{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+}
+@media screen and (min-width:1360px){
+  .about-text{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px}
+  .about-text p{margin-bottom:0;max-width:68ch}
+  .about-text p:first-child{grid-column:1 / -1;max-width:86ch}
+  .about-text p:not(:first-child){padding:14px 16px;background:var(--sl50);border:1px solid var(--sl200);border-radius:9px}
+  .exp-ul:has(li:nth-child(3)){display:block;column-count:2;column-gap:32px;column-fill:balance}
+  .exp-ul:has(li:nth-child(3))>li{break-inside:avoid;margin-bottom:6px}
+  .exp-ul:has(li:nth-child(3))>li:last-child{margin-bottom:0}
+  .edu-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+  .cert-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+  .awards-co{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;align-items:start}
+  .awards-co-name{grid-column:1 / -1;margin-bottom:2px}
+  .award-row{margin-bottom:0}
+  .award-desc{max-width:78ch}
+  .rec-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+  .rec-quote p{max-width:76ch}
+}
+@media screen and (min-width:1450px){
+  .impact-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+  .impact-item[data-impact="sponsored-ads"]{grid-column:span 2}
+  .proj-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+}
+@media screen and (min-width:1600px){
+  .skill-groups{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 24px}
+}
+@media print{
+  .profile-toc{display:none!important}
+  .card.auto-opened .card-chevron{transform:rotate(-90deg)}
+  .card.auto-opened .card-head{margin-bottom:0;padding-bottom:0;border-bottom:none}
+  .card.auto-opened>:not(.card-head){display:none}
+}
 </style>
 </head>
 <body>
@@ -2567,6 +2649,50 @@ Shared representation / layers
 <script>
 (function(){
   var CHEV = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>';
+  var ORIGINALLY_OPEN = {
+    'about': true,
+    'impact-signature-outcomes': true
+  };
+  var WIDE_OPEN_BY_DEFAULT = {
+    'experience': true,
+    'skills': true
+  };
+  var wideMq = window.matchMedia ? window.matchMedia('(min-width: 1180px)') : null;
+  function isWideViewport(){
+    return wideMq ? wideMq.matches : window.innerWidth >= 1180;
+  }
+  function slugify(s){
+    return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+  }
+
+  var mainEl = document.querySelector('main');
+  var entries = [];
+  var tocLinks = {};
+  var wideAutoEntries = [];
+
+  function syncTocState(slug, isOpen){
+    var link = tocLinks[slug];
+    if(!link) return;
+    link.classList.toggle('is-open', isOpen);
+  }
+
+  function applyWideDefault(entry, wide){
+    if(entry.userToggled) return;
+    if(wide){
+      entry.card.classList.remove('collapsed');
+      entry.card.classList.add('auto-opened');
+      entry.head.setAttribute('aria-expanded', 'true');
+      syncTocState(entry.slug, true);
+    }else{
+      entry.card.classList.remove('auto-opened');
+      entry.card.classList.add('collapsed');
+      entry.head.setAttribute('aria-expanded', 'false');
+      syncTocState(entry.slug, false);
+    }
+  }
+
+  var initialWide = isWideViewport();
+
   document.querySelectorAll('main > .card').forEach(function(card){
     var head = card.querySelector('.card-head');
     if(!head) return;
@@ -2578,18 +2704,125 @@ Shared representation / layers
     head.setAttribute('tabindex','0');
     var title = head.querySelector('.card-title');
     var name = title ? title.textContent.trim() : '';
-    var openByDefault = (name === 'About' || name.indexOf('Impact') === 0);
-    if(!openByDefault) card.classList.add('collapsed');
-    head.setAttribute('aria-expanded', openByDefault ? 'true' : 'false');
+    var slug = slugify(name);
+    if(slug){
+      card.setAttribute('data-section', slug);
+      if(!card.id) card.id = 'section-' + slug;
+    }
+    var entry = { card: card, head: head, id: card.id, slug: slug, name: name, userToggled: false };
+    var originallyOpen = !!ORIGINALLY_OPEN[slug];
+    var wideDefault = !!WIDE_OPEN_BY_DEFAULT[slug];
+    if(originallyOpen){
+      head.setAttribute('aria-expanded', 'true');
+    }else if(wideDefault){
+      wideAutoEntries.push(entry);
+      applyWideDefault(entry, initialWide);
+    }else{
+      card.classList.add('collapsed');
+      head.setAttribute('aria-expanded', 'false');
+    }
     function toggle(){
+      entry.userToggled = true;
+      card.classList.remove('auto-opened');
       var collapsed = card.classList.toggle('collapsed');
       head.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      syncTocState(slug, !collapsed);
     }
     head.addEventListener('click', toggle);
     head.addEventListener('keydown', function(e){
       if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(); }
     });
+    if(slug && name){
+      entries.push(entry);
+    }
   });
+
+  if(wideMq && wideAutoEntries.length){
+    var onWideChange = function(e){
+      wideAutoEntries.forEach(function(entry){ applyWideDefault(entry, e.matches); });
+    };
+    if(wideMq.addEventListener) wideMq.addEventListener('change', onWideChange);
+  }
+
+  if(mainEl && mainEl.parentNode && entries.length){
+    var shell = document.createElement('div');
+    shell.className = 'profile-shell';
+    mainEl.parentNode.insertBefore(shell, mainEl);
+
+    var toc = document.createElement('aside');
+    toc.className = 'profile-toc';
+    toc.hidden = true;
+    var tocNav = document.createElement('div');
+    tocNav.className = 'profile-toc-list';
+    tocNav.setAttribute('role', 'navigation');
+    tocNav.setAttribute('aria-label', 'Profile sections');
+
+    entries.forEach(function(entry){
+      var a = document.createElement('a');
+      a.className = 'profile-toc-link';
+      if(!entry.card.classList.contains('collapsed')) a.classList.add('is-open');
+      a.href = '#' + entry.id;
+      a.textContent = entry.name;
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        if(entry.card.classList.contains('collapsed')){
+          entry.card.classList.remove('collapsed');
+          entry.head.setAttribute('aria-expanded', 'true');
+          syncTocState(entry.slug, true);
+        }
+        window.requestAnimationFrame(function(){
+          entry.card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        setActive(entry.slug);
+      });
+      tocLinks[entry.slug] = a;
+      tocNav.appendChild(a);
+    });
+
+    toc.appendChild(tocNav);
+    shell.appendChild(toc);
+    shell.appendChild(mainEl);
+
+    function setActive(slug){
+      Object.keys(tocLinks).forEach(function(key){
+        tocLinks[key].classList.toggle('is-active', key === slug);
+      });
+    }
+    setActive(entries[0].slug);
+
+    if('IntersectionObserver' in window){
+      var visible = {};
+      var io = new IntersectionObserver(function(obs){
+        obs.forEach(function(item){
+          var slug = item.target.getAttribute('data-section');
+          if(!slug) return;
+          if(item.isIntersecting){
+            visible[slug] = item.boundingClientRect.top;
+          }else{
+            delete visible[slug];
+          }
+        });
+        var bestSlug = null;
+        var bestScore = Infinity;
+        Object.keys(visible).forEach(function(slug){
+          var dist = Math.abs(visible[slug] - 90);
+          if(dist < bestScore){ bestScore = dist; bestSlug = slug; }
+        });
+        if(bestSlug) setActive(bestSlug);
+      }, { rootMargin: '-80px 0px -55% 0px', threshold: [0, 0.1, 0.5] });
+      entries.forEach(function(entry){ io.observe(entry.card); });
+    }
+
+    function hideTocForPrint(){ toc.style.display = 'none'; }
+    function restoreTocAfterPrint(){ toc.style.display = ''; }
+    window.addEventListener('beforeprint', hideTocForPrint);
+    window.addEventListener('afterprint', restoreTocAfterPrint);
+    if(window.matchMedia){
+      var printMq = window.matchMedia('print');
+      var onPrintChange = function(e){ e.matches ? hideTocForPrint() : restoreTocAfterPrint(); };
+      if(printMq.addEventListener) printMq.addEventListener('change', onPrintChange);
+    }
+  }
 
   var projects = document.querySelector('.projects-card');
   if(projects){
@@ -2607,6 +2840,7 @@ Shared representation / layers
       });
     }
   }
+  window.__syncProfileTocState = syncTocState;
 })();
 </script>
 
@@ -2622,6 +2856,7 @@ Shared representation / layers
       projects.classList.remove('collapsed');
       var heading = projects.querySelector('.card-head');
       if(heading) heading.setAttribute('aria-expanded', 'true');
+      if(window.__syncProfileTocState) window.__syncProfileTocState('projects', true);
     }
     detail.open = true;
     window.requestAnimationFrame(function(){ detail.scrollIntoView({block:'start',behavior:'instant'}); });
